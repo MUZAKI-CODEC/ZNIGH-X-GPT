@@ -21,7 +21,7 @@ jobs:
 
       - name: Ekstrak ZIP
         run: |
-          unzip -q Znight-Sound-1.1.4-source.zip
+          unzip -oq Znight-Sound-1.1.4-source.zip
           GRADLEW=$(find . -name gradlew -type f | head -n 1)
           echo "PROJECT_DIR=$(dirname "$GRADLEW")" >> $GITHUB_ENV
 
